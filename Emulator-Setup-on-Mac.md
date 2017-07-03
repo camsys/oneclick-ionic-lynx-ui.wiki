@@ -15,7 +15,5 @@ The tabs of interest are SDK Platforms and SDK Tools
 * Android SDK Build Version 19.1.0+ (Should already be installed)
 * Android Support Repository (Should already be installed)
 
-Then use the command line to configure you devices for a Nexus 5 (or another popular common size phone)<br>
-`android avd`
-
-Adding mobile p
+Create an empty project and use this to manage your android virtual machines. <br>
+Tools > Android > ADV
