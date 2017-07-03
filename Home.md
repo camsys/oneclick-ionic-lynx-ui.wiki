@@ -36,6 +36,7 @@ If Ionic is out of date or not installed run <br>
 ## Running the application
 Run in the browser: <br>
 `ionic serve`<br>
+**BE SURE TO ALWAYS RUN THE SERVER WHILE TRYING TO TEST THE EMULATORS OR THEY WON'T RENDER ANYTHING**
 
 Quick run on an emulator with logged resulst to the console:<br>
 `ionic emulate cordova [platform] -l -c` ios, android, 
@@ -51,6 +52,7 @@ If that fails with an error "“Error: Cannot read property ‘replace’ of und
 `cd platforms/android/cordova/`<br>
 `npm install android`<br>
 `cordova platform update android`
+If that continues to fail go to: platfgorms/android/cordova/lib/emulator.js and change line 203 from `var num = target.split('(API level ')[1].replace(')', '');` to `var num = target.match(/\d+/)[0];`
 
 To start a new ionic project the command should be <br>
 `ionic start <APP NAME> --type=ionic-angular` <br>
