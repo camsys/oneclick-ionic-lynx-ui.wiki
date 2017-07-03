@@ -33,6 +33,18 @@ At the time of writing you should have at least `2.1.18`<br>
 If Ionic is out of date or not installed run <br>
 `npm install -g ionic`
 
+## Running the application
+Run in the browser: <br>
+`ionic serve`<br>
+
+Quick run on an emulator with logged resulst to the console:<br>
+`ionic emulate [platform] -l -c` ios, android, 
+
+Run on a device or simulator:<br>
+`ionic cordova run ios`<br>
+`ionic cordova run android`<br>
+ 
+
 To start a new ionic project the command should be <br>
 `ionic start <APP NAME> --type=ionic-angular` <br>
 From there you will have a variety of templates to use. This project is based on the side menu.
