@@ -17,3 +17,5 @@ The tabs of interest are SDK Platforms and SDK Tools
 
 Create an empty project and use this to manage your android virtual machines. <br>
 Tools > Android > ADV
+
+In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
