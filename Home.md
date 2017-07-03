@@ -1,23 +1,38 @@
 Welcome to the oneclick-oinic-lynx-ui wiki!
+#Initial setup 
 
-Setting Up emulators (MAC system)  <br>
-## IOS Emulator Setup
-Download Xcode from the mac store. <br>
+## Install NodeJs 
+Test if you already have NodeJs by running <br>
+`node -v`<br>
+At the time of writing you should have at least `v6.9.2`<br>
+If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/) <br>
+If you NodeJs is out of date then run the following <br>
+`npm cache clean -f` <br>
+`sudo npm install -g n` <br>
+If NPM is not installed follow the instructions below then update node and npm again to ensure you are on the latest version.
 
-after that install the ios simulator node module run: <br>
-`npm install -g ios-sim`<br>
+## Install Node Package Manager (NPM)
+Test if you already have npm by running <br>
+`npm -v`<br>
+At the time of writing you should have at least `3.10.9`<br>
+If npm is out of date or not installed run
+`npm install npm -g`
 
-## Android Emulator Setup
-Either install android studio from google or run:<br>
-`android sdk`<br>
+## Install Apache Cordova
+Test if you already have Cordova by running <br>
+`cordova -v`<br>
+At the time of writing you should have at least `6.4.0`<br>
+If Cordova is out of date or not installed run <br>
+`npm install -g cordova`
 
-Then choose these settings (These are stand alone components in android studio):<br>
-* Android SDK for target Android version
-* Android Platform Tool
-* Android SDK Build Version 19.1.0+
-* Android Support Repository
+## Install Ionic
+Test if you already have Ionic by running <br>
+`ionic -v`<br>
+At the time of writing you should have at least `2.1.18`<br>
+If Ionic is out of date or not installed run <br>
+`npm install -g ionic`
 
-Then use the command line to configure you devices for a Nexus 5 (or another popular common size phone)<br>
-`android avd`
 
-Adding mobile p
+
+
+
