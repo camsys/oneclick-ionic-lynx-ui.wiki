@@ -42,8 +42,16 @@ Quick run on an emulator with logged resulst to the console:<br>
 
 Run on a device or simulator:<br>
 `ionic cordova run ios`<br>
+If that fails with an error "“Error: Cannot read property ‘replace’ of undefined”" try the following: <br>
+`cd platforms/ios/cordova/`<br>
+`npm install ios-sim` <br>
+`cordova platform update ios-sim`
+
 `ionic cordova run android`<br>
- 
+If that fails with an error "“Error: Cannot read property ‘replace’ of undefined”" try the following: <br>
+`cd platforms/android/cordova/`<br>
+`npm install android`<br>
+`cordova platform update android`
 
 To start a new ionic project the command should be <br>
 `ionic start <APP NAME> --type=ionic-angular` <br>
