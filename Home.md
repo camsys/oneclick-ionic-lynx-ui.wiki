@@ -38,7 +38,7 @@ Run in the browser: <br>
 `ionic serve`<br>
 
 Quick run on an emulator with logged resulst to the console:<br>
-`ionic emulate [platform] -l -c` ios, android, 
+`ionic emulate cordova [platform] -l -c` ios, android, 
 
 Run on a device or simulator:<br>
 `ionic cordova run ios`<br>
