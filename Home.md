@@ -33,7 +33,8 @@ At the time of writing you should have at least `2.1.18`<br>
 If Ionic is out of date or not installed run <br>
 `npm install -g ionic`
 
-
-
+To start a new ionic project the command should be <br>
+`ionic start <APP NAME> --type=ionic-angular` <br>
+From there you will have a variety of templates to use. This project is based on the side menu.
 
 
