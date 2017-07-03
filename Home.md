@@ -1,5 +1,6 @@
-Welcome to the oneclick-oinic-lynx-ui wiki!
+Welcome to the oneclick-oinic-lynx-ui wiki!<br>
 #Initial setup 
+This will help ensure a developer has all the NPM packages necessary to create a new project or start a new project.
 
 ## Install NodeJs 
 Test if you already have NodeJs by running <br>
