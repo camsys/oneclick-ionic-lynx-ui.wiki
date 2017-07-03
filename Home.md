@@ -45,7 +45,6 @@ Run on a device or simulator:<br>
 If that fails with an error "“Error: Cannot read property ‘replace’ of undefined”" try the following: <br>
 `cd platforms/ios/cordova/`<br>
 `npm install ios-sim` <br>
-`cordova platform update ios-sim`
 
 `ionic cordova run android`<br>
 If that fails with an error "“Error: Cannot read property ‘replace’ of undefined”" try the following: <br>
