@@ -24,14 +24,17 @@ Test if you already have Cordova by running <br>
 `cordova -v`<br>
 At the time of writing you should have at least `6.4.0`<br>
 If Cordova is out of date or not installed run <br>
-`npm install -g cordova`
+`npm install -g cordova` or `sudo npm install -g cordova`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
 `ionic -v`<br>
 At the time of writing you should have at least `2.1.18`<br>
 If Ionic is out of date or not installed run <br>
-`npm install -g ionic`
+`npm install -g ionic` or `sudo npm install -g ionic`
+
+## Install Other Dependencies
+Run `npm install`
 
 ## Running the application
 Run in the browser: <br>
