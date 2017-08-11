@@ -7,3 +7,4 @@
 * `npm install @types/google-maps --save-dev --save-exact` Extends the typescript definitions to include google maps library resources.
 * `npm install --save @ionic-native/geolocation` Adds additional resources to tie into the cordova plugin.
 * `npm install ng2-translate --save` Adds Angular 2 translation. I.e. google translation.
+* `npm install ionic-native --save` Adds natively accessing some cordova functions <-- this may not be necessary
