@@ -19,3 +19,5 @@ Create an empty project and use this to manage your android virtual machines. <b
 Tools > Android > ADV
 
 In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
+
+Additional instruction for deploying the app on app stores: http://ionicframework.com/docs/v1/guide/publishing.html
