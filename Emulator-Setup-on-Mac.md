@@ -20,4 +20,7 @@ Tools > Android > ADV
 
 In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
 
-Additional instruction for deploying the app on app stores: http://ionicframework.com/docs/v1/guide/publishing.html
+Additional instruction for deploying the app on app stores: 
+https://ionicframework.com/docs/intro/deploying/
+older details but also good documentation:
+http://ionicframework.com/docs/v1/guide/publishing.html
