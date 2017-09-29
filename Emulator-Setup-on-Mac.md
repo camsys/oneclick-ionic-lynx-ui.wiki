@@ -24,6 +24,8 @@ The tabs of interest are SDK Platforms and SDK Tools
 Create an empty project and use this to manage your android virtual machines. <br>
 Tools > Android > ADV
 
+You'll have to create a virtual device (AVD) in Android Studio before you can run an android emulator.
+
 In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
 
 Additional instruction for deploying the app on app stores: 
