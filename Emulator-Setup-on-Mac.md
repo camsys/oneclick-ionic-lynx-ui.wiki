@@ -26,6 +26,8 @@ Tools > Android > ADV
 
 You'll have to create a virtual device (AVD) in Android Studio before you can run an android emulator.
 
+You may also need to manually install HAXM if you're on OSX 10.13: https://blog.celogeek.com/201708/672/android-studio-emulator-haxm-on-mac-os-high-serria-10-13/
+
 In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
 
 Additional instruction for deploying the app on app stores: 
