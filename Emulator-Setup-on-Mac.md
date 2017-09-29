@@ -26,9 +26,6 @@ Tools > Android > ADV
 
 In theory all of these steps can be taken via command line options with the Android SDK, in practice these steps seem to get harder and harder to complete without the UI.
 
-To properly set up android platform on cordova, follow these steps:
-https://cordova.apache.org/docs/en/latest/guide/platforms/android/
-
 Additional instruction for deploying the app on app stores: 
 https://ionicframework.com/docs/intro/deploying/
 older details but also good documentation:
