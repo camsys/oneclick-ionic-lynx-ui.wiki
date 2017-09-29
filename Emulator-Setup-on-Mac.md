@@ -4,6 +4,10 @@ Download Xcode from the mac store. <br>
 after that install the ios simulator node module run: <br>
 `npm install -g ios-sim`<br>
 
+May need to update to latest version of OSX, uninstall and reinstall latest version of XCode, and follow instructions on this thread: https://github.com/phonegap/ios-sim/issues/218
+
+This required uninstalling and reinstalling ```cordova platform ios```, and removing the cordova-plugin-console plugin.
+
 # Android Emulator Setup
 [Install Android Studio](https://developer.android.com/studio/index.html) from google <br>
 
