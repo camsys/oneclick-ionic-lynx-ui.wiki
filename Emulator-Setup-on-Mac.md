@@ -8,6 +8,8 @@ May need to update to latest version of OSX, uninstall and reinstall latest vers
 
 This required uninstalling and reinstalling ```cordova platform ios```, and removing the cordova-plugin-console plugin.
 
+If installed successfully, ```ionic cordova run ios``` should succeed.
+
 # Android Emulator Setup
 [Install Android Studio](https://developer.android.com/studio/index.html) from google <br>
 
