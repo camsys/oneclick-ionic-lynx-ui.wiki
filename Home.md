@@ -5,7 +5,7 @@ This will help ensure a developer has all the NPM packages necessary to create a
 ## Install NodeJs 
 Test if you already have NodeJs by running <br>
 `node -v`<br>
-At the time of writing you should have at least `v6.9.2`<br>
+At the time of writing you should have at least `v6.9.2`(current version `v6.15.1`)<br> 
 If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/) <br>
 If you NodeJs is out of date then run the following <br>
 `npm cache clean -f` <br>
@@ -15,21 +15,21 @@ If NPM is not installed follow the instructions below then update node and npm a
 ## Install Node Package Manager (NPM)
 Test if you already have npm by running <br>
 `npm -v`<br>
-At the time of writing you should have at least `3.10.9`<br>
+At the time of writing you should have at least `3.10.9` (current version `v3.10.10`)<br>
 If npm is out of date or not installed run
 `npm install npm -g`
 
 ## Install Apache Cordova
 Test if you already have Cordova by running <br>
 `cordova -v`<br>
-At the time of writing you should have at least `6.4.0`<br>
+At the time of writing you should have at least `6.4.0` (current version `v8.0.0`)<br>
 If Cordova is out of date or not installed run <br>
 `npm install -g cordova` or `sudo npm install -g cordova`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
 `ionic -v`<br>
-At the time of writing you should have at least `2.1.18`<br>
+At the time of writing you should have at least `2.1.18`(current version `v3.19.0`)<br> 
 If Ionic is out of date or not installed run <br>
 `npm install -g ionic` or `sudo npm install -g ionic`
 
